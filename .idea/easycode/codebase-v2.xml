@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/src/DropDownExample/MultiSelectDropdown.java;C:/Users/91898/IdeaProjects/selenium/src/DropDownExample/SelectSingleDropDown.java;C:/Users/91898/IdeaProjects/selenium/src/DropDownExample/SingleSelectDropDown.java;C:/Users/91898/IdeaProjects/selenium/src/MouseBasedActions/ClickNHold.java;C:/Users/91898/IdeaProjects/selenium/src/MouseBasedActions/DoubleClicked.java;C:/Users/91898/IdeaProjects/selenium/src/selenium_practice/ImpMethods.java;C:/Users/91898/IdeaProjects/selenium/src/selenium_practice/LocatorTypes.java;C:/Users/91898/IdeaProjects/selenium/src/selenium_practice/WebDriverClass.java;C:/Users/91898/IdeaProjects/selenium/src/WebElements/IsEnable.java;C:/Users/91898/IdeaProjects/selenium/src/WebElements/IsSelectedBtn.java;C:/Users/91898/IdeaProjects/selenium/src/WebElements/WebElementExample.java;C:/Users/91898/IdeaProjects/selenium/src/Main.java" />
+  </component>
+</project>
